@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Gasoline Calculator</string>
+    <string name="gasCanDescription">a picture of a gas can</string>
+    <string name="titleText">Gasoline Calculator</string>
+    <string name="paramDistanceLabel">Distance</string>
+    <string name="paramCostPGalLabel">Cost per Gallon</string>
+    <string name="paramMiPGalLabel">Highway MPG</string>
+    <string name="paramDistanceInputHint">Please enter the distance</string>
+    <string name="costPGalInputHint">Please enter the cost per gallon</string>
+    <string name="paramMiPGalInputHint">Please enter the vehicle\'s miles per gallon</string>
+    <string name="paramDriverLabel">Aggressive Driver?</string>
+    <string name="paramACLabel">Need A/C?</string>
+    <string name="paramACInputYes">Yes</string>
+    <string name="paramACInputNo">No</string>
+    <string name="paramRoadTypeLabel">Road Type</string>
+    <string name="paramSpeedLabel">Average Speed</string>
+    <string name="calculateButtonInnerText">Calculate!</string>
+    <string name="resultsLabel">You\'ll need to spend this much on a round trip:</string>
+</resources>

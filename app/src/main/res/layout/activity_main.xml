@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/appLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <androidx.gridlayout.widget.GridLayout
+        android:id="@+id/titleLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="15dp">
+
+        <ImageView
+            android:id="@+id/titleImageLeft"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:contentDescription="@string/gasCanDescription"
+            android:scaleType="centerInside"
+            app:layout_columnWeight="1"
+            app:layout_rowWeight="1"
+            app:srcCompat="@drawable/gascan" />
+
+        <TextView
+            android:id="@+id/titleText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="@string/titleText"
+            android:textAlignment="center"
+            android:textSize="28sp"
+            app:layout_columnWeight="2"
+            app:layout_rowWeight="1" />
+
+        <ImageView
+            android:id="@+id/titleImageRight"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:contentDescription="@string/gasCanDescription"
+            android:scaleType="centerInside"
+            app:layout_columnWeight="1"
+            app:layout_rowWeight="1"
+            app:srcCompat="@drawable/gascan" />
+    </androidx.gridlayout.widget.GridLayout>
+
+    <LinearLayout
+        android:id="@+id/paramsLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="10dp">
+
+        <androidx.gridlayout.widget.GridLayout
+            android:id="@+id/paramDistanceLayout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/paramDistanceLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:width="0dp"
+                android:labelFor="@id/paramDistanceInput"
+                android:text="@string/paramDistanceLabel"
+                android:textAlignment="textStart"
+                android:textSize="20dp"
+                app:layout_columnWeight="5"
+                app:layout_gravity="center_vertical"
+                app:layout_rowWeight="1" />
+
+            <EditText
+                android:id="@+id/paramDistanceInput"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:width="0dp"
+                android:ems="10"
+                android:hint="@string/paramDistanceInputHint"
+                android:inputType="number"
+                android:numeric="decimal"
+                app:layout_columnWeight="6"
+                app:layout_rowWeight="1" />
+        </androidx.gridlayout.widget.GridLayout>
+
+        <androidx.gridlayout.widget.GridLayout
+            android:id="@+id/paramCostPGalLayout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/paramCostPGalLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:width="0dp"
+                android:labelFor="@id/paramDistanceInput"
+                android:text="@string/paramCostPGalLabel"
+                android:textAlignment="textStart"
+                android:textSize="20dp"
+                app:layout_columnWeight="5"
+                app:layout_gravity="center_vertical"
+                app:layout_rowWeight="1" />
+
+            <EditText
+                android:id="@+id/paramCostPGalInput"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:width="0dp"
+                android:ems="10"
+                android:hint="@string/costPGalInputHint"
+                android:inputType="number"
+                android:numeric="decimal"
+                app:layout_columnWeight="6"
+                app:layout_rowWeight="1" />
+        </androidx.gridlayout.widget.GridLayout>
+
+        <androidx.gridlayout.widget.GridLayout
+            android:id="@+id/paramMiPGalLayout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/paramMiPGalLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:width="0dp"
+                android:labelFor="@id/paramDistanceInput"
+                android:text="@string/paramMiPGalLabel"
+                android:textAlignment="textStart"
+                android:textSize="20dp"
+                app:layout_columnWeight="5"
+                app:layout_gravity="center_vertical"
+                app:layout_rowWeight="1" />
+
+            <EditText
+                android:id="@+id/paramMiPGalInput"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:width="0dp"
+                android:ems="10"
+                android:hint="@string/paramMiPGalInputHint"
+                android:inputType="number"
+                android:numeric="decimal"
+                app:layout_columnWeight="6"
+                app:layout_rowWeight="1" />
+        </androidx.gridlayout.widget.GridLayout>
+
+        <androidx.gridlayout.widget.GridLayout
+            android:id="@+id/paramDriverLayout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/paramDriverLabel"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:width="0dp"
+                android:labelFor="@id/paramDistanceInput"
+                android:text="@string/paramDriverLabel"
+                android:textAlignment="textStart"
+                android:textSize="20dp"
+                app:layout_columnWeight="5"
+                app:layout_gravity="center_vertical"
+                app:layout_rowWeight="1" />
+
+            <CheckBox
+                android:id="@+id/paramDriverInput"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:width="0dp"
+                android:gravity="start|center_vertical"
+                android:textAlignment="center"
+                app:layout_columnWeight="6"
+                app:layout_rowWeight="1" />
+
+        </androidx.gridlayout.widget.GridLayout>
+
+        <androidx.gridlayout.widget.GridLayout
+            android:id="@+id/paramACLayout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/paramACLabel"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:width="0dp"
+                android:fitsSystemWindows="false"
+                android:labelFor="@id/paramDistanceInput"
+                android:text="@string/paramACLabel"
+                android:textAlignment="textStart"
+                android:textSize="20sp"
+                app:layout_columnWeight="5"
+                app:layout_gravity="center_vertical"
+                app:layout_rowWeight="1" />
+
+            <RadioGroup
+                android:id="@+id/paramACInputGroup"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:layout_columnWeight="6"
+                app:layout_rowWeight="1">
+
+                <androidx.gridlayout.widget.GridLayout
+                    android:id="@+id/paramInputGroupLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <RadioButton
+                        android:id="@+id/paramACInputYes"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/paramACInputYes" />
+
+                    <RadioButton
+                        android:id="@+id/paramACInputNo"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/paramACInputNo" />
+                </androidx.gridlayout.widget.GridLayout>
+
+            </RadioGroup>
+
+        </androidx.gridlayout.widget.GridLayout>
+
+        <androidx.gridlayout.widget.GridLayout
+            android:id="@+id/paramRoadTypeLayout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingVertical="10dp">
+
+            <TextView
+                android:id="@+id/paramRoadTypeLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:width="0dp"
+                android:labelFor="@id/paramDistanceInput"
+                android:text="@string/paramRoadTypeLabel"
+                android:textAlignment="textStart"
+                android:textSize="20dp"
+                app:layout_column="1"
+                app:layout_columnWeight="5"
+                app:layout_gravity="center_vertical"
+                app:layout_row="0"
+                app:layout_rowWeight="1" />
+
+            <Spinner
+                android:id="@+id/paramRoadTypeInput"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:dropDownWidth="0dp"
+                android:entries="@array/paramRoadTypeInputEntries"
+                app:layout_columnWeight="6"
+                app:layout_rowWeight="1" />
+
+        </androidx.gridlayout.widget.GridLayout>
+
+        <androidx.gridlayout.widget.GridLayout
+            android:id="@+id/paramSpeedLayout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:paddingVertical="10dp">
+
+            <TextView
+                android:id="@+id/paramSpeedLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:width="0dp"
+                android:labelFor="@id/paramDistanceInput"
+                android:text="@string/paramSpeedLabel"
+                android:textAlignment="textStart"
+                android:textSize="20sp"
+                app:layout_column="1"
+                app:layout_columnWeight="5"
+                app:layout_gravity="top"
+                app:layout_row="0"
+                app:layout_rowWeight="1" />
+
+            <LinearLayout
+                android:id="@+id/paramSpeedInputLayout"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layout_columnWeight="6"
+                app:layout_rowWeight="1">
+
+                <SeekBar
+                    android:id="@+id/paramSpeedInput"
+                    style="@style/Widget.AppCompat.SeekBar.Discrete"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:max="7"
+                    android:progress="6" />
+
+                <TextView
+                    android:id="@+id/paramSpeedInputLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:text="TextView" />
+            </LinearLayout>
+
+        </androidx.gridlayout.widget.GridLayout>
+
+        <Button
+            android:id="@+id/calculateButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/calculateButtonInnerText" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/resultsLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/resultsLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:text="@string/resultsLabel"
+            android:textSize="28dp" />
+
+        <TextView
+            android:id="@+id/resultsOutput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:textSize="30sp" />
+    </LinearLayout>
+
+</LinearLayout>
